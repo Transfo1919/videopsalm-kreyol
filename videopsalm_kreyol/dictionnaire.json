@@ -1,0 +1,1303 @@
+{
+ "_note": "Dictionnaire ancienne orthographe / fautes courantes -> créole moderne (IPN). Clé = forme moderne, valeur = formes à remplacer (en minuscules). Une forme moderne avec majuscule (Jezi, Senyè) garde toujours sa majuscule.",
+ "mots": {
+  "adore": [
+   "adoré"
+  ],
+  "ale": [
+   "alé"
+  ],
+  "alelouya": [
+   "alelouia",
+   "alélouya"
+  ],
+  "amou l": [
+   "amou-i",
+   "amou-l"
+  ],
+  "anba": [
+   "an-ba"
+  ],
+  "ankò": [
+   "anko",
+   "ankó"
+  ],
+  "ansanm": [
+   "ansan'm",
+   "ansan-m",
+   "ansann"
+  ],
+  "anwo": [
+   "anro"
+  ],
+  "anyen": [
+   "agnin",
+   "angnin",
+   "aniin",
+   "anyin"
+  ],
+  "ape": [
+   "apé"
+  ],
+  "asire": [
+   "asuré"
+  ],
+  "atansyon": [
+   "atansion"
+  ],
+  "avè m": [
+   "avè-m"
+  ],
+  "avèk": [
+   "avek"
+  ],
+  "ban m": [
+   "ba-m",
+   "ban-m"
+  ],
+  "beni": [
+   "béni"
+  ],
+  "benyen": [
+   "bengnen",
+   "bingnin"
+  ],
+  "Betleyèm": [
+   "betleèm",
+   "bétléèm"
+  ],
+  "bezwen": [
+   "bezouin",
+   "bezwin",
+   "bézouin",
+   "bézwen"
+  ],
+  "Bondye": [
+   "bon-dieu",
+   "bon-dié",
+   "bon-dye",
+   "bondie",
+   "bondieu",
+   "bondié",
+   "bondye",
+   "bondyé"
+  ],
+  "bonte": [
+   "bonté"
+  ],
+  "briye": [
+   "briyé"
+  ],
+  "bwa": [
+   "boua"
+  ],
+  "byen": [
+   "bi-in",
+   "bien_kr",
+   "biin",
+   "byin"
+  ],
+  "byento": [
+   "bi-into",
+   "biinto"
+  ],
+  "bèje": [
+   "bèjé"
+  ],
+  "bò": [
+   "bo"
+  ],
+  "chache": [
+   "chaché"
+  ],
+  "chanje": [
+   "chanjé"
+  ],
+  "chante": [
+   "chanté"
+  ],
+  "chemen": [
+   "chemin",
+   "chemin_kr",
+   "chémin"
+  ],
+  "chèche": [
+   "cheche",
+   "chèché"
+  ],
+  "de": [
+   "dé"
+  ],
+  "defann": [
+   "defan-n",
+   "défan-n"
+  ],
+  "delivrans": [
+   "délivrans"
+  ],
+  "delivre": [
+   "délivré"
+  ],
+  "delivre m": [
+   "délivré-m"
+  ],
+  "depi": [
+   "dépi"
+  ],
+  "desann": [
+   "desan-n",
+   "dessann",
+   "desàn",
+   "désan-n",
+   "déssan-n"
+  ],
+  "devan": [
+   "dévan"
+  ],
+  "dezè": [
+   "deze",
+   "dezé",
+   "dézè",
+   "dézé"
+  ],
+  "di m": [
+   "di-m"
+  ],
+  "dwe": [
+   "doue",
+   "doué"
+  ],
+  "Dye": [
+   "dieu_kr",
+   "dié"
+  ],
+  "e": [
+   "é"
+  ],
+  "ede": [
+   "édé"
+  ],
+  "ede m": [
+   "édé-m"
+  ],
+  "elas": [
+   "élas"
+  ],
+  "Emanyèl": [
+   "emanyèl",
+   "éma-nuèl",
+   "émanuèl"
+  ],
+  "enposib": [
+   "imposib",
+   "inposib"
+  ],
+  "epi": [
+   "épi"
+  ],
+  "espwa": [
+   "espoua",
+   "éspoua",
+   "éspwa"
+  ],
+  "fado m": [
+   "fado'm",
+   "fado-m"
+  ],
+  "fatige": [
+   "fatigé"
+  ],
+  "fin": [
+   "fi-n",
+   "fin-n"
+  ],
+  "fwa": [
+   "foua"
+  ],
+  "fè": [
+   "fé"
+  ],
+  "fè l": [
+   "fè-l",
+   "fèl"
+  ],
+  "fè m": [
+   "fem",
+   "fè-m"
+  ],
+  "fòk": [
+   "fok"
+  ],
+  "fòs": [
+   "fos"
+  ],
+  "fòtin": [
+   "fòtu-n"
+  ],
+  "gen": [
+   "gin"
+  ],
+  "genyen": [
+   "gengnen",
+   "genyin",
+   "gingnen",
+   "gingnin",
+   "ginyen",
+   "ginyin"
+  ],
+  "gide": [
+   "gidé"
+  ],
+  "gide m": [
+   "gidé-m"
+  ],
+  "glwa": [
+   "gloua"
+  ],
+  "gwo": [
+   "gro"
+  ],
+  "janm": [
+   "jan-m"
+  ],
+  "janmen": [
+   "janmin"
+  ],
+  "Jezi": [
+   "jesi",
+   "jezu",
+   "jezus",
+   "jésu",
+   "jézi",
+   "jézu",
+   "jézus"
+  ],
+  "Jezikri": [
+   "jezi-kri",
+   "jezikri",
+   "jezu-kri",
+   "jezukri",
+   "jézi-kri",
+   "jézu-kri",
+   "jézukri"
+  ],
+  "jiska": [
+   "jusk",
+   "juska"
+  ],
+  "jwa": [
+   "joua"
+  ],
+  "jwenn": [
+   "join-n",
+   "jouin",
+   "jouin-n",
+   "jouinn",
+   "jwen",
+   "jwin-n"
+  ],
+  "k ap": [
+   "k-ap",
+   "kap"
+  ],
+  "kache": [
+   "kaché"
+  ],
+  "kanpe": [
+   "kanpé"
+  ],
+  "kapab": [
+   "kapap"
+  ],
+  "ke": [
+   "ké"
+  ],
+  "kenbe": [
+   "kenbé",
+   "kinbe",
+   "kinbin",
+   "kinbé"
+  ],
+  "kenbe m": [
+   "kenbe-m",
+   "kinbin-m",
+   "kinbé-m"
+  ],
+  "kenbe n": [
+   "kinbin-n"
+  ],
+  "kite": [
+   "kité"
+  ],
+  "kite m": [
+   "kite-m",
+   "kité-m"
+  ],
+  "klere": [
+   "kléré"
+  ],
+  "konbyen": [
+   "konbi-in",
+   "konbiin"
+  ],
+  "kondi": [
+   "kondui"
+  ],
+  "kondi m": [
+   "kondui-m"
+  ],
+  "konfye m": [
+   "konfié-m"
+  ],
+  "konn": [
+   "kon-n"
+  ],
+  "konnen": [
+   "konin",
+   "konnin"
+  ],
+  "konprann": [
+   "konpran-n"
+  ],
+  "konte m": [
+   "konté-m"
+  ],
+  "kote": [
+   "koté"
+  ],
+  "kouche": [
+   "kouché"
+  ],
+  "koule": [
+   "koulé"
+  ],
+  "kouman": [
+   "koman"
+  ],
+  "kounye": [
+   "kounié",
+   "kounyè"
+  ],
+  "kounye a": [
+   "kounié-a",
+   "kounyè-a"
+  ],
+  "koute": [
+   "kouté"
+  ],
+  "kouwòn": [
+   "kouro-n",
+   "kouron",
+   "kouron-n",
+   "kourone",
+   "kourò-n",
+   "kouròn"
+  ],
+  "kraze": [
+   "krazé"
+  ],
+  "krent": [
+   "krint"
+  ],
+  "kretyen": [
+   "kreti-in",
+   "kretiin",
+   "kretyin",
+   "kréti-in",
+   "krétiin",
+   "krétyin"
+  ],
+  "Kris": [
+   "kris"
+  ],
+  "kriye": [
+   "krié"
+  ],
+  "kwa": [
+   "koua",
+   "kroua"
+  ],
+  "kwè": [
+   "kouè",
+   "kwe"
+  ],
+  "kè m": [
+   "kè-m"
+  ],
+  "l a": [
+   "l-a"
+  ],
+  "l ap": [
+   "l'ap",
+   "l-ap",
+   "lap"
+  ],
+  "lage m": [
+   "lagem",
+   "lagé-m"
+  ],
+  "lalin": [
+   "lalu-n"
+  ],
+  "lanmou": [
+   "lamou"
+  ],
+  "lave": [
+   "lavé"
+  ],
+  "lespri": [
+   "léspri"
+  ],
+  "Lespri": [
+   "lèspri"
+  ],
+  "Letènèl": [
+   "letenel",
+   "letènel",
+   "letènèl",
+   "lètènèl",
+   "létènel",
+   "létènèl"
+  ],
+  "leve": [
+   "lévé"
+  ],
+  "li menm": [
+   "li-men-m",
+   "li-menm",
+   "li-min'm",
+   "li-minm"
+  ],
+  "limyè": [
+   "limiè",
+   "lumiè",
+   "lumié",
+   "lumyè"
+  ],
+  "loue": [
+   "loué"
+  ],
+  "lwanj": [
+   "louanj",
+   "louanje"
+  ],
+  "lwen": [
+   "louin",
+   "lwin"
+  ],
+  "lè": [
+   "lé"
+  ],
+  "lè l": [
+   "lè-l"
+  ],
+  "lè m": [
+   "lè-m"
+  ],
+  "lòt": [
+   "lot"
+  ],
+  "m a": [
+   "m'a",
+   "m-a",
+   "ma"
+  ],
+  "m ap": [
+   "m'ap",
+   "m'apé",
+   "m-ap",
+   "m-apé",
+   "map",
+   "mape",
+   "mapé"
+  ],
+  "m bezwen": [
+   "m-bezouin",
+   "m-bézouin",
+   "mbezwen"
+  ],
+  "m konnen": [
+   "mkonnen",
+   "mkonnin"
+  ],
+  "m pa": [
+   "m-pa",
+   "mpa"
+  ],
+  "mache": [
+   "maché"
+  ],
+  "machin": [
+   "machi-n"
+  ],
+  "mande": [
+   "mandé"
+  ],
+  "manke": [
+   "manké"
+  ],
+  "mann": [
+   "ma-n",
+   "man-n"
+  ],
+  "men": [
+   "min"
+  ],
+  "menm": [
+   "men-m",
+   "min'm",
+   "min-m",
+   "min-n",
+   "minm",
+   "minn",
+   "min’m",
+   "mèm"
+  ],
+  "mennen": [
+   "minnin"
+  ],
+  "mennen m": [
+   "minnin-m"
+  ],
+  "mete": [
+   "mété"
+  ],
+  "mizè": [
+   "mizé"
+  ],
+  "monn": [
+   "mon-n"
+  ],
+  "monte": [
+   "monté"
+  ],
+  "montre": [
+   "montré"
+  ],
+  "moun": [
+   "moun-n"
+  ],
+  "move": [
+   "mové"
+  ],
+  "mwen": [
+   "moin",
+   "mouen",
+   "mouin",
+   "mouinn",
+   "mwin",
+   "mwèn"
+  ],
+  "mwen menm": [
+   "mouin-min'm",
+   "mouin-minm",
+   "mwen-menm"
+  ],
+  "mèt": [
+   "mét"
+  ],
+  "mèveye": [
+   "meveye",
+   "mèvèyé",
+   "mèvéyé",
+   "méveye"
+  ],
+  "n a": [
+   "n-a",
+   "na"
+  ],
+  "n ap": [
+   "n-ap",
+   "nap"
+  ],
+  "nanm": [
+   "nan-m"
+  ],
+  "nenpòt": [
+   "ninpot",
+   "ninpòt"
+  ],
+  "netwaye": [
+   "nétouayé"
+  ],
+  "non m": [
+   "non-m"
+  ],
+  "nwa": [
+   "noua"
+  ],
+  "nyaj": [
+   "nuaj"
+  ],
+  "obeyisan": [
+   "obéisan"
+  ],
+  "okenn": [
+   "okin"
+  ],
+  "ou a": [
+   "oua"
+  ],
+  "ou menm": [
+   "ou-men-m",
+   "ou-min'm"
+  ],
+  "p ap": [
+   "pap"
+  ],
+  "pa ka": [
+   "paka"
+  ],
+  "pa t": [
+   "pat"
+  ],
+  "padone": [
+   "padonin",
+   "padonne",
+   "padonnin",
+   "padonné"
+  ],
+  "pale": [
+   "palé"
+  ],
+  "panse": [
+   "pansé"
+  ],
+  "pase": [
+   "pasé"
+  ],
+  "paske": [
+   "pask",
+   "paské"
+  ],
+  "pawòl": [
+   "parol",
+   "paròl",
+   "pawol"
+  ],
+  "peche": [
+   "péché"
+  ],
+  "peche m": [
+   "peche-m",
+   "péché-m"
+  ],
+  "pechè": [
+   "péchè"
+  ],
+  "peyi": [
+   "pei",
+   "péi",
+   "péyi"
+  ],
+  "pi": [
+   "pui"
+  ],
+  "pisan": [
+   "puisan"
+  ],
+  "pisans": [
+   "puisans",
+   "puissans"
+  ],
+  "piske": [
+   "puiske",
+   "puiské"
+  ],
+  "plen": [
+   "plin"
+  ],
+  "plis": [
+   "plus_kr"
+  ],
+  "pote": [
+   "poté",
+   "pòté"
+  ],
+  "pou l": [
+   "pou-l"
+  ],
+  "pou m": [
+   "pou'm",
+   "pou-m",
+   "poum"
+  ],
+  "pou n": [
+   "pou-n"
+  ],
+  "poze": [
+   "pozé"
+  ],
+  "prale": [
+   "pralé"
+  ],
+  "pran n": [
+   "pran-n"
+  ],
+  "pre": [
+   "pré"
+  ],
+  "presye": [
+   "presie",
+   "présié"
+  ],
+  "prezans": [
+   "prézans"
+  ],
+  "priye": [
+   "priyé",
+   "prié"
+  ],
+  "priyè": [
+   "priè"
+  ],
+  "pwen": [
+   "pouin"
+  ],
+  "pwoteje m": [
+   "pwotejem"
+  ],
+  "pye": [
+   "pié"
+  ],
+  "pèdi": [
+   "pèdu",
+   "pédu"
+  ],
+  "pèsonn": [
+   "pèson-n"
+  ],
+  "rachte": [
+   "rachté"
+  ],
+  "rakonte": [
+   "rakonté"
+  ],
+  "redanmtè": [
+   "rédanmtè"
+  ],
+  "regle": [
+   "réglé"
+  ],
+  "rele": [
+   "rélé"
+  ],
+  "renmen": [
+   "renmin",
+   "rinmen",
+   "rinmin"
+  ],
+  "renmen m": [
+   "renmen-m",
+   "rinmin-m"
+  ],
+  "repo": [
+   "répo"
+  ],
+  "resevwa": [
+   "résévoua"
+  ],
+  "rete": [
+   "rété"
+  ],
+  "rive": [
+   "rivé"
+  ],
+  "rivyè": [
+   "riviè"
+  ],
+  "sa a": [
+   "sa-a"
+  ],
+  "sa k": [
+   "sa-k",
+   "sak"
+  ],
+  "sa m": [
+   "sa-m"
+  ],
+  "sali": [
+   "salu"
+  ],
+  "sanble": [
+   "sanblé"
+  ],
+  "santi m": [
+   "santi-m"
+  ],
+  "se": [
+   "sé"
+  ],
+  "sekou": [
+   "sékou"
+  ],
+  "selès": [
+   "sélès"
+  ],
+  "sen": [
+   "sin"
+  ],
+  "Sentespri": [
+   "sen-espri",
+   "sent-espri",
+   "sentespri",
+   "sin-espri",
+   "sint-espri",
+   "sintespri"
+  ],
+  "Senyè": [
+   "segne",
+   "segnè",
+   "segné",
+   "senie",
+   "seniè",
+   "senye",
+   "senyè",
+   "seye",
+   "seyè",
+   "sègnè",
+   "ségne",
+   "ségnè",
+   "ségné",
+   "séniè",
+   "sényè"
+  ],
+  "si m": [
+   "si-m"
+  ],
+  "sispann": [
+   "suspan-n"
+  ],
+  "sonje": [
+   "sonjé"
+  ],
+  "souple": [
+   "souplé"
+  ],
+  "soutyen": [
+   "soutiin"
+  ],
+  "sove": [
+   "sové"
+  ],
+  "sove m": [
+   "sove-m",
+   "sové-m"
+  ],
+  "Sovè": [
+   "sovè"
+  ],
+  "sovè a": [
+   "sovè-a"
+  ],
+  "sovè m": [
+   "sovè-m"
+  ],
+  "swen": [
+   "soin",
+   "souin"
+  ],
+  "swiv": [
+   "suiv"
+  ],
+  "syèl": [
+   "siel",
+   "sièl",
+   "syel"
+  ],
+  "sèten": [
+   "sètin"
+  ],
+  "t ap": [
+   "t-ap",
+   "tap"
+  ],
+  "tande": [
+   "tandé"
+  ],
+  "tann": [
+   "tan-n"
+  ],
+  "te": [
+   "té"
+  ],
+  "tenèb": [
+   "ténèb"
+  ],
+  "tonbe": [
+   "tonbé"
+  ],
+  "toujou": [
+   "toijou"
+  ],
+  "tounen": [
+   "tounin"
+  ],
+  "Toupisan": [
+   "tou-pisan",
+   "tou-puisan",
+   "toupuisan"
+  ],
+  "twonpe m": [
+   "twonpem"
+  ],
+  "twouble": [
+   "troublé"
+  ],
+  "twouve": [
+   "trouvé"
+  ],
+  "twò": [
+   "tro"
+  ],
+  "twòn": [
+   "tron",
+   "trò-n",
+   "tròn"
+  ],
+  "twòp": [
+   "trop"
+  ],
+  "venkè": [
+   "vinkè"
+  ],
+  "veye": [
+   "véyé"
+  ],
+  "vi m": [
+   "vi-m"
+  ],
+  "viktwa": [
+   "viktoua"
+  ],
+  "vin": [
+   "vi-n",
+   "vin-n",
+   "vinn"
+  ],
+  "vini": [
+   "vi-ni"
+  ],
+  "vle": [
+   "vlé"
+  ],
+  "volonte": [
+   "volanté",
+   "volonté"
+  ],
+  "voltije": [
+   "vòltijé"
+  ],
+  "voye": [
+   "voyé"
+  ],
+  "vre": [
+   "vré"
+  ],
+  "vwa": [
+   "voua"
+  ],
+  "vye": [
+   "vié"
+  ],
+  "w ap": [
+   "w-ap",
+   "wap"
+  ],
+  "wa": [
+   "roua"
+  ],
+  "wayòm": [
+   "rouayom",
+   "rwayom"
+  ],
+  "wo": [
+   "ro"
+  ],
+  "wout": [
+   "rout",
+   "route"
+  ],
+  "wè": [
+   "ouè",
+   "oué"
+  ],
+  "wòch": [
+   "roch",
+   "ròch"
+  ],
+  "y a": [
+   "ya"
+  ],
+  "y ap": [
+   "y-ap",
+   "yap"
+  ],
+  "ye": [
+   "yé"
+  ],
+  "yon": [
+   "gnou",
+   "gnoun",
+   "you"
+  ],
+  "youn": [
+   "you-n"
+  ],
+  "zanmi m": [
+   "zanmi-m"
+  ],
+  "zwazo": [
+   "zouazo"
+  ],
+  "zye": [
+   "zié"
+  ],
+  "èske": [
+   "eske",
+   "eské",
+   "èské"
+  ]
+ },
+ "identiques": [
+  "anba",
+  "fin",
+  "konsa",
+  "lavi",
+  "loue",
+  "monn",
+  "ofri",
+  "okenn",
+  "piti",
+  "toujou",
+  "vin"
+ ],
+ "expressions": [
+  [
+   "\\bbon[\\s-]+dieu\\b",
+   "Bondye"
+  ],
+  [
+   "\\bbon[\\s-]+dié\\b",
+   "Bondye"
+  ],
+  [
+   "\\bla\\s+vi\\b(?!-)",
+   "lavi"
+  ],
+  [
+   "\\bla\\s+fin\\b",
+   "lafen"
+  ],
+  [
+   "\\bla\\s+min\\b",
+   "lamen"
+  ],
+  [
+   "\\bsin\\s+espri\\b",
+   "Sentespri"
+  ],
+  [
+   "\\bsint\\s+espri\\b",
+   "Sentespri"
+  ],
+  [
+   "\\bsen\\s+espri\\b",
+   "Sentespri"
+  ],
+  [
+   "\\bsent\\s+espri\\b",
+   "Sentespri"
+  ],
+  [
+   "\\bla\\s+pè\\b",
+   "lapè"
+  ],
+  [
+   "\\bla\\s+gras\\b",
+   "lagras"
+  ],
+  [
+   "\\bl[éeè]\\s+m[oò]n-?n\\b",
+   "lemonn"
+  ],
+  [
+   "\\ble\\s+monn\\b",
+   "lemonn"
+  ],
+  [
+   "\\brete\\s+fem\\b",
+   "rete fèm"
+  ],
+  [
+   "\\bdé\\s+san-n\\b",
+   "desann"
+  ],
+  [
+   "\\bla\\s+ma-?n-?n?\\b",
+   "lamann"
+  ],
+  [
+   "\\bla\\s+pin-n\\b",
+   "lapenn"
+  ],
+  [
+   "\\bla\\s+penn\\b",
+   "lapenn"
+  ]
+ ],
+ "francais_a_garder": [
+  "alleluia",
+  "alléluia",
+  "amen",
+  "amour",
+  "and",
+  "arme",
+  "au",
+  "aux",
+  "avec",
+  "bien",
+  "bonheur",
+  "c'est",
+  "car",
+  "ce",
+  "cette",
+  "chantons",
+  "chaque",
+  "christ",
+  "coeurs",
+  "croix",
+  "cœur",
+  "d'amour",
+  "d'un",
+  "dans",
+  "des",
+  "dieu",
+  "double",
+  "du",
+  "déjà",
+  "délivrance",
+  "elle",
+  "emmanuel",
+  "en",
+  "esprit",
+  "espérance",
+  "est",
+  "et",
+  "fidèle",
+  "fois",
+  "gloire",
+  "god",
+  "grâce",
+  "guerrier",
+  "génération",
+  "holy",
+  "hosanna",
+  "il",
+  "ils",
+  "immolé",
+  "in",
+  "is",
+  "j'ai",
+  "jamais",
+  "je",
+  "jesus",
+  "jour",
+  "jusqu'à",
+  "jésus",
+  "l'agneau",
+  "l'amour",
+  "l'esprit",
+  "l'eternel",
+  "l'instant",
+  "l'oint",
+  "l'église",
+  "l'éternel",
+  "l'éternité",
+  "le",
+  "les",
+  "leur",
+  "lord",
+  "louange",
+  "love",
+  "lui",
+  "m'as",
+  "ma",
+  "mais",
+  "majesté",
+  "me",
+  "mes",
+  "moi",
+  "mon",
+  "my",
+  "n'est",
+  "ne",
+  "nos",
+  "nous",
+  "noèl",
+  "noël",
+  "nuit",
+  "obéissant",
+  "of",
+  "on",
+  "paix",
+  "par",
+  "pas",
+  "plus",
+  "pour",
+  "puissant",
+  "qu'il",
+  "quand",
+  "que",
+  "quel",
+  "qui",
+  "roi",
+  "rémède",
+  "répondre",
+  "s'il",
+  "sa",
+  "sacrifié",
+  "saint",
+  "sauveur",
+  "se",
+  "seigneur",
+  "ses",
+  "sois",
+  "soit",
+  "son",
+  "sur",
+  "ta",
+  "te",
+  "tes",
+  "the",
+  "to",
+  "toi",
+  "ton",
+  "toujours",
+  "tous",
+  "tout-puissant",
+  "tu",
+  "un",
+  "une",
+  "veux",
+  "victoire",
+  "vie",
+  "viens",
+  "vos",
+  "vous",
+  "walk",
+  "y",
+  "your"
+ ],
+ "fusion_n_apres_voyelle_ouverte": [
+  "amè",
+  "bò",
+  "mo",
+  "mò",
+  "mòn",
+  "samaritè",
+  "siklò",
+  "trò",
+  "zò"
+ ]
+}

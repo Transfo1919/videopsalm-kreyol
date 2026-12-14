@@ -1,0 +1,14 @@
+config.json
+travail/
+__pycache__/
+*.pyc
+*.pkl
+*.vpc
+*.vpagd
+*.csv
+.pytest_cache/
+
+exemple/VideoPsalm/
+exemple/Agendas/
+exemple/travail/
+exemple/config.json
