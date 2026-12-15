@@ -118,6 +118,33 @@ python -m unittest discover tests
 
 Le convertisseur a aussi été vérifié contre la version utilisée en vrai : 0 différence sur près de 28 000 lignes.
 
+## Recueils protégés : passer par l'interface de VideoPsalm
+
+Certains recueils (`.vpc`) sont protégés : l'outil ne peut pas les lire ni les écrire directement, et il ne cherche pas à les déchiffrer. On peut quand même les corriger comme on le ferait à la main dans VideoPsalm, mais en automatique : le dossier [interface/](interface/) contient trois scripts qui pilotent l'interface.
+
+1. **Lire** les chants (copier les paroles de chaque chant) :
+   ```powershell
+   powershell -STA -Command "& .\interface\lire_recueils.ps1 -Livres 4,5 -Sortie chants.jsonl"
+   ```
+   `-Livres` donne les numéros des recueils dans l'arbre de VideoPsalm (0 = le premier).
+2. **Préparer** le plan et la page de relecture :
+   ```powershell
+   python interface\preparer_plan.py chants.jsonl plan.json relecture.html [--francais codes.txt]
+   ```
+   Les chants en français sont laissés de côté. Pour ceux que le détecteur rate, on les liste dans `codes.txt` (`ABR 12`, un par ligne).
+3. **Écrire** les chants corrigés (colle paroles et titre) :
+   ```powershell
+   powershell -STA -Command "& .\interface\ecrire_recueils.ps1 -Plan plan.json -Livres 4,5"
+   ```
+   Si un recueil est trié par titre, l'ordre change pendant l'écriture : utiliser plutôt `-Codes "ABR 12","ABR 13"`, qui cherche chaque chant par son titre.
+4. **Enregistrer** : fermer VideoPsalm et répondre **Oui** à « Enregistrer les recueils ? ». Le fichier reste protégé.
+
+À savoir :
+- Sauvegardez les `.vpc` avant de commencer.
+- Les positions de clic sont prévues pour VideoPsalm 1.26 en plein écran 1920×1080.
+- Ne touchez ni la souris ni le clavier pendant que le script tourne. S'il perd VideoPsalm (une autre fenêtre passe devant), il s'arrête tout de suite au lieu de cliquer ailleurs.
+- Avant de coller un chant, le script vérifie que les paroles affichées sont bien celles lues au départ ; sinon il le saute. Tout est noté dans `ecriture.log`.
+
 ## Limites
 
 - Le convertisseur se trompe parfois sur un mot rare ou un nom propre : **la relecture humaine n'est pas optionnelle**. Les erreurs trouvées se corrigent dans le dictionnaire.
